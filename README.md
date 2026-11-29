@@ -35,11 +35,11 @@ For an introduction to robot deliberation, refer to [Ingrand and Ghallab (2017)]
 
 ### Behavior Abstractions
 
-* [AutoAPMS](https://github.com/AutoAPMS) - Modular domain-agnostic framework for developing and executing behaviors with [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,320 | 🐛 24 | 🌐 C++ | 📅 2026-11-13 integrated deeply into the ROS 2 ecosystem.
-* [SMACC2](https://github.com/robosoft-ai/SMACC2) ⭐ 385 | 🐛 4 | 🌐 C++ | 📅 2026-11-25 - State machine implementation in C++.
-* [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) ⭐ 349 | 🐛 47 | 🌐 C++ | 📅 2025-11-25 - ROS 2 wrapper for [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,320 | 🐛 24 | 🌐 C++ | 📅 2026-11-13, an implementation of behavior trees in C++.
+* [AutoAPMS](https://github.com/AutoAPMS) - Modular domain-agnostic framework for developing and executing behaviors with [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,321 | 🐛 24 | 🌐 C++ | 📅 2026-11-13 integrated deeply into the ROS 2 ecosystem.
+* [SMACC2](https://github.com/robosoft-ai/SMACC2) ⭐ 386 | 🐛 4 | 🌐 C++ | 📅 2026-11-25 - State machine implementation in C++.
+* [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) ⭐ 349 | 🐛 47 | 🌐 C++ | 📅 2025-11-25 - ROS 2 wrapper for [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,321 | 🐛 24 | 🌐 C++ | 📅 2026-11-13, an implementation of behavior trees in C++.
 * [YASMIN](https://github.com/uleroboticsgroup/yasmin) ⭐ 284 | 🐛 0 | 🌐 Python | 📅 2026-11-14 - State machine implementation for C++ and Python.
-* [PyTrees ROS](https://github.com/splintered-reality/py_trees_ros) ⭐ 235 | 🐛 19 | 🌐 Python | 📅 2026-09-15 - ROS 2 wrapper for the [PyTrees](https://github.com/splintered-reality/py_trees) ⭐ 655 | 🐛 24 | 🌐 Python | 📅 2026-11-27 behavior tree library.
+* [PyTrees ROS](https://github.com/splintered-reality/py_trees_ros) ⭐ 235 | 🐛 19 | 🌐 Python | 📅 2026-09-15 - ROS 2 wrapper for the [PyTrees](https://github.com/splintered-reality/py_trees) ⭐ 655 | 🐛 22 | 🌐 Python | 📅 2026-11-28 behavior tree library.
 * [BT Studio](https://github.com/JdeRobot/bt-studio) ⭐ 122 | 🐛 4 | 🌐 Python | 📅 2026-09-11 - A web IDE for development of behavior trees. Uses PyTrees internally, but leverages the XML representation in BehaviorTree.CPP to define trees.
 * [ros\_bt\_py](https://github.com/fzi-forschungszentrum-informatik/ros2_ros_bt_py) ⭐ 115 | 🐛 19 | 🌐 Python | 📅 2026-10-09 - ROS 2 and Python based library for behavior trees, with a ReactJS based web GUI.
 * [FlexBE](https://github.com/FlexBE/flexbe_behavior_engine) ⭐ 78 | 🐛 2 | 🌐 Python | 📅 2026-05-20 - State machine implementation with web-based GUI.
@@ -99,4 +99,4 @@ For an introduction to robot deliberation, refer to [Ingrand and Ghallab (2017)]
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
