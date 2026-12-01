@@ -35,11 +35,11 @@ For an introduction to robot deliberation, refer to [Ingrand and Ghallab (2017)]
 
 ### Behavior Abstractions
 
-* [AutoAPMS](https://github.com/AutoAPMS) - Modular domain-agnostic framework for developing and executing behaviors with [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,323 | 🐛 24 | 🌐 C++ | 📅 2026-11-13 integrated deeply into the ROS 2 ecosystem.
+* [AutoAPMS](https://github.com/AutoAPMS) - Modular domain-agnostic framework for developing and executing behaviors with [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,324 | 🐛 24 | 🌐 C++ | 📅 2026-11-13 integrated deeply into the ROS 2 ecosystem.
 * [SMACC2](https://github.com/robosoft-ai/SMACC2) ⭐ 386 | 🐛 4 | 🌐 C++ | 📅 2026-11-25 - State machine implementation in C++.
-* [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) ⭐ 349 | 🐛 47 | 🌐 C++ | 📅 2025-11-25 - ROS 2 wrapper for [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,323 | 🐛 24 | 🌐 C++ | 📅 2026-11-13, an implementation of behavior trees in C++.
-* [YASMIN](https://github.com/uleroboticsgroup/yasmin) ⭐ 284 | 🐛 0 | 🌐 Python | 📅 2026-11-14 - State machine implementation for C++ and Python.
-* [PyTrees ROS](https://github.com/splintered-reality/py_trees_ros) ⭐ 235 | 🐛 19 | 🌐 Python | 📅 2026-09-15 - ROS 2 wrapper for the [PyTrees](https://github.com/splintered-reality/py_trees) ⭐ 656 | 🐛 22 | 🌐 Python | 📅 2026-11-28 behavior tree library.
+* [BehaviorTree.ROS2](https://github.com/BehaviorTree/BehaviorTree.ROS2) ⭐ 350 | 🐛 47 | 🌐 C++ | 📅 2025-11-25 - ROS 2 wrapper for [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) ⭐ 4,324 | 🐛 24 | 🌐 C++ | 📅 2026-11-13, an implementation of behavior trees in C++.
+* [YASMIN](https://github.com/uleroboticsgroup/yasmin) ⭐ 285 | 🐛 0 | 🌐 Python | 📅 2026-11-14 - State machine implementation for C++ and Python.
+* [PyTrees ROS](https://github.com/splintered-reality/py_trees_ros) ⭐ 235 | 🐛 19 | 🌐 Python | 📅 2026-09-15 - ROS 2 wrapper for the [PyTrees](https://github.com/splintered-reality/py_trees) ⭐ 656 | 🐛 23 | 🌐 Python | 📅 2026-11-28 behavior tree library.
 * [BT Studio](https://github.com/JdeRobot/bt-studio) ⭐ 122 | 🐛 4 | 🌐 Python | 📅 2026-09-11 - A web IDE for development of behavior trees. Uses PyTrees internally, but leverages the XML representation in BehaviorTree.CPP to define trees.
 * [ros\_bt\_py](https://github.com/fzi-forschungszentrum-informatik/ros2_ros_bt_py) ⭐ 115 | 🐛 19 | 🌐 Python | 📅 2026-10-09 - ROS 2 and Python based library for behavior trees, with a ReactJS based web GUI.
 * [FlexBE](https://github.com/FlexBE/flexbe_behavior_engine) ⭐ 78 | 🐛 2 | 🌐 Python | 📅 2026-05-20 - State machine implementation with web-based GUI.
@@ -49,7 +49,7 @@ For an introduction to robot deliberation, refer to [Ingrand and Ghallab (2017)]
 
 * [pyrobosim](https://github.com/sea-bass/pyrobosim) ⭐ 393 | 🐛 6 | 🌐 Python | 📅 2026-11-02 - ROS 2 enabled 2D mobile robot simulator for behavior prototyping.
 * [NEXUS](https://github.com/osrf/nexus) ⭐ 59 | 🐛 30 | 🌐 C++ | 📅 2026-01-07 - A ROS 2 framework for orchestrating industrial robotic lines and cells.
-* [rmf\_task](https://github.com/open-rmf/rmf_task) ⭐ 29 | 🐛 25 | 🌐 C++ | 📅 2026-11-30 - Composable task definitions and multi-robot task allocation (MRTA) planner in C++.
+* [rmf\_task](https://github.com/open-rmf/rmf_task) ⭐ 29 | 🐛 24 | 🌐 C++ | 📅 2026-12-01 - Composable task definitions and multi-robot task allocation (MRTA) planner in C++.
 * [MoveIt Pro](https://picknik.ai/pro/) - ROS 2 based commercial software that uses BehaviorTree.CPP and MoveIt.
 
 ## Presentations
@@ -99,4 +99,4 @@ For an introduction to robot deliberation, refer to [Ingrand and Ghallab (2017)]
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
